@@ -1,1 +1,1 @@
-# CIS-153-DMACC-Fall-2026
+This is the code for Tim Hugen's Final Project for CIS 153 - Data Structures, Fall 2026.
